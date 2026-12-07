@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/18CSC302J-CN",
+  "branch": "main",
+  "title": "Computer Networks Lab (18CSC302J)",
+  "description": "C socket programs for the 18CSC302J networks lab (TCP/IP, UDP, ARP, FTP, remote commands) plus Packet Tracer files.",
+  "accent": "#c2255c",
+  "app": null
+}

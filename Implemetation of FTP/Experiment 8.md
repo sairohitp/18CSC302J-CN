@@ -1,4 +1,4 @@
-## File Transfer Protocol implementation in C
+### File Transfer Protocol implementation in C
 
 The server offers the following operations:
  - `PUT` : Upload a file to server
@@ -6,8 +6,7 @@ The server offers the following operations:
  - `MPUT` : Upload multiple files of specified extension
  - `MGET` : Download multiple files of specified extension
 
-## Instructions
-============
+## ### Instructions
 
 ```
 $ gcc server.c -lpthread -o server

@@ -1,2 +1,11 @@
 .vscode
 .DS_Store
+
+node_modules/
+dist/
+_site/
+__pycache__/
+*.pyc
+.idea/
+xcuserdata/
+.env
